@@ -24,4 +24,3 @@ I'm a backend and AI software engineer with 7+ years of experience, mostly worki
 ## Links
 
 - LinkedIn: [linkedin.com/in/andresgutierrezarcia](https://www.linkedin.com/in/andresgutierrezarcia/)
-- Website: [andresgutierrez.tech](https://www.andresgutierrez.tech)
